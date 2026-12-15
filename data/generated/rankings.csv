@@ -130,8 +130,8 @@ Alexei Popyrin,128,448.0,34233
 Nicolas Mejia,129,446.0,34968
 Tristan Schoolkate,130,445.0,67986
 Shintaro Mochizuki,131,444.0,73742
-Max Alcala Gurri,132,442.0,68981
-Nikolas Sanchez-Izquierdo,133,438.0,41484
+Nikolas Sanchez-Izquierdo,132,438.0,41484
+Max Alcala Gurri,133,433.0,68981
 Stefanos Sakellaridis,134,431.0,74880
 Moise Kouame,135,429.0,111498
 Gustavo Heide,136,429.0,74899
@@ -152,27 +152,27 @@ Darwin Blanch,150,386.0,92243
 Michael Mmoh,151,386.0,26925
 Liam Draxl,152,379.0,53532
 Dylan Dietrich,153,379.0,85859
-Ilia Simakin,154,367.0,84083
-Tom Gentzsch,155,363.0,86351
-Lukas Neumayer,156,362.0,83314
-Alexandre Muller,157,361.0,28108
-Jack Draper,158,360.0,63017
-Zhizhen Zhang,159,354.0,26140
-Dusan Lajovic,160,353.0,12190
-Taro Daniel,161,350.0,20648
-Stan Wawrinka,162,343.0,1092
-Jan Kumstat,163,341.0,94531
-Gabriel Diallo,164,339.0,68627
-Pavel Kotov,165,339.0,45553
-Billy Harris,166,339.0,29180
-Andrea Guerrieri,167,339.0,40187
-Mark Lajal,168,336.0,87283
-Joel Schwaerzler,169,334.0,97369
-Gauthier Onclin,170,333.0,56641
-Nicolai Budkov Kjaer,171,331.0,104215
-Sascha Gueymard Wayenburg,172,325.0,83554
-Marco Cecchinato,173,325.0,20104
-Felix Balshaw,174,324.0,106767
+Felix Balshaw,154,373.0,106767
+Ilia Simakin,155,367.0,84083
+Tom Gentzsch,156,363.0,86351
+Lukas Neumayer,157,362.0,83314
+Alexandre Muller,158,361.0,28108
+Jack Draper,159,360.0,63017
+Zhizhen Zhang,160,354.0,26140
+Dusan Lajovic,161,353.0,12190
+Taro Daniel,162,350.0,20648
+Stan Wawrinka,163,343.0,1092
+Jan Kumstat,164,341.0,94531
+Gabriel Diallo,165,339.0,68627
+Pavel Kotov,166,339.0,45553
+Billy Harris,167,339.0,29180
+Andrea Guerrieri,168,339.0,40187
+Mark Lajal,169,336.0,87283
+Joel Schwaerzler,170,334.0,97369
+Gauthier Onclin,171,333.0,56641
+Nicolai Budkov Kjaer,172,331.0,104215
+Sascha Gueymard Wayenburg,173,325.0,83554
+Marco Cecchinato,174,325.0,20104
 Guido Ivan Justo,175,324.0,61966
 Bernard Tomic,176,322.0,11522
 Mika Brunold,177,320.0,84377
@@ -180,322 +180,322 @@ Chris Rodesch,178,317.0,54163
 Inaki Montes-De La Torre,179,316.0,71614
 Joao Lucas Reis Da Silva,180,315.0,50000
 Diego Dedura,181,315.0,104494
-Clement Tabur,182,308.0,47259
-Gonzalo Bueno,183,307.0,73983
-Matheus Pucinelli De Almeida,184,305.0,64916
-Stefano Travaglia,185,305.0,12097
-Harold Mayot,186,304.0,60140
-Elmer Moller,187,302.0,81189
+Elmer Moller,182,310.0,81189
+Clement Tabur,183,308.0,47259
+Gonzalo Bueno,184,307.0,73983
+Matheus Pucinelli De Almeida,185,305.0,64916
+Stefano Travaglia,186,305.0,12097
+Harold Mayot,187,304.0,60140
 Jack Pinnington Jones,188,302.0,79067
 Kilian Feldbausch,189,302.0,85862
-Alexis Galarneau,190,297.0,39043
-Tristan Boyer,191,296.0,56195
-Juan Manuel La Serna,192,294.0,86275
-Keegan Smith,193,292.0,56211
-David Jorda Sanchis,194,290.0,18669
-Timofey Skatov,195,290.0,55257
-Luka Pavlovic,196,288.0,53909
-Andre Ilagan,197,288.0,59169
-August Holmgren,198,286.0,47387
-Edas Butvilas,199,285.0,87766
-Valerio Aboian,200,282.0,73268
-Henry Searle,201,281.0,92094
-Jeff Wolf,202,280.0,46722
-Franco Roncadelli,203,279.0,58723
-Matteo Martineau,204,279.0,35323
-Tomas Barrios Vera,205,278.0,30849
-Daniil Glinka,206,278.0,48825
-Lautaro Midon,207,275.0,90203
-Marvin Moeller,208,274.0,52968
-Juan Carlos Prado Angelo,209,273.0,89131
-Facundo Mena,210,273.0,14898
-Rio Noguchi,211,272.0,50143
-Oliver Tarvet,212,270.0,87767
-Pol Martin Tiffon,213,268.0,51853
-Kimmer Coppejans,214,267.0,23298
-Felipe Meligeni Alves,215,264.0,36617
-Braden Shick,216,264.0,88050
+Matthew Dellavedova,190,302.0,40795
+Alexis Galarneau,191,297.0,39043
+Tristan Boyer,192,296.0,56195
+Juan Manuel La Serna,193,294.0,86275
+Keegan Smith,194,292.0,56211
+David Jorda Sanchis,195,290.0,18669
+Timofey Skatov,196,290.0,55257
+Luka Pavlovic,197,288.0,53909
+Andre Ilagan,198,288.0,59169
+Valerio Aboian,199,287.0,73268
+August Holmgren,200,286.0,47387
+Edas Butvilas,201,285.0,87766
+Henry Searle,202,281.0,92094
+Jeff Wolf,203,280.0,46722
+Franco Roncadelli,204,279.0,58723
+Matteo Martineau,205,279.0,35323
+Tomas Barrios Vera,206,278.0,30849
+Daniil Glinka,207,278.0,48825
+Lautaro Midon,208,275.0,90203
+Marvin Moeller,209,274.0,52968
+Juan Carlos Prado Angelo,210,273.0,89131
+Facundo Mena,211,273.0,14898
+Rio Noguchi,212,272.0,50143
+Oliver Tarvet,213,270.0,87767
+Pol Martin Tiffon,214,268.0,51853
+Kimmer Coppejans,215,267.0,23298
+Felipe Meligeni Alves,216,264.0,36617
 Andres Andrade,217,261.0,37492
-Matthew Dellavedova,218,259.0,40795
-Colton Smith,219,256.0,89108
-Raul Brancaccio,220,256.0,33904
-Liam Broady,221,255.0,18016
-Remy Bertola,222,255.0,35296
-Ilya Ivashka,223,254.0,28296
-Aidan Mayo,224,254.0,76333
-Thiago Moura Monteiro,225,253.0,14609
-Alex Barrena,226,253.0,75042
-Daniel Rincon,227,252.0,76010
-Stefan Kozlov,228,251.0,26221
-Marat Sharipov (RUS),229,250.0,80183
+Daniel Rincon,218,260.0,76010
+Braden Shick,219,257.0,88050
+Colton Smith,220,256.0,89108
+Raul Brancaccio,221,256.0,33904
+Liam Broady,222,255.0,18016
+Remy Bertola,223,255.0,35296
+Ilya Ivashka,224,254.0,28296
+Aidan Mayo,225,254.0,76333
+Marat Sharipov (RUS),226,254.0,80183
+Thiago Moura Monteiro,227,253.0,14609
+Alex Barrena,228,253.0,75042
+Stefan Kozlov,229,251.0,26221
 Genaro Alberto Olivieri,230,250.0,37577
 Philip Henning,231,250.0,58005
-Maxim Mrva,232,249.0,97984
-Alex Bolt,233,247.0,19689
-Omar Jasika,234,247.0,26965
-Francesco Maestrelli,235,246.0,63737
-Jay Dylan Hara Friend,236,246.0,89501
-Thomas Faurel,237,243.0,100234
-Juncheng Shang,238,242.0,86082
-Luca Nardi,239,241.0,71221
-Max Hans Rehberg,240,241.0,74153
-Alejandro Moro Canas,241,241.0,60625
-Harry Wendelken,242,240.0,65558
-Pierre-Hugues Herbert,243,238.0,14727
-Yosuke Watanuki,244,238.0,32729
-Michele Ribecai,245,238.0,100225
-Maks Kasnikowski,246,237.0,84060
-Juan Pablo Varillas,247,235.0,26153
-Max Houkes,248,235.0,68393
-Roberto Bautista Agut,249,233.0,1837
-Patrick Kypson,250,233.0,46718
-Matias Soto,251,232.0,58609
-Luka Mikrut,252,231.0,85851
-Felix Gill,253,230.0,73608
-Mees Rottgering,254,229.0,96765
-Chun Hsin Tseng,255,228.0,47557
-Leandro Riedi,256,227.0,79064
-Filippo Romano,257,227.0,90774
-Federico Agustin Gomez,258,225.0,35376
-Vitaliy Sachko,259,225.0,28904
-Sumit Nagal,260,225.0,26922
-Cristian Garin,261,224.0,24840
-Eliot Spizzirri,262,223.0,71083
-Rodrigo Pacheco Mendez,263,223.0,89396
-Abedallah Shelbayh,264,221.0,76009
-Sebastian Gorzny,265,218.0,92474
-Dominic Stricker,266,217.0,73196
-Yu Hsiou Hsu,267,217.0,45979
-Gianluca Cadenasso,268,216.0,96517
-Calvin Hemery,269,216.0,25533
-Mackenzie Mcdonald,270,215.0,18094
-Yi Zhou,271,214.0,97973
-Roberto Carballes Baena,272,213.0,21506
-Cezar Cretu,273,210.0,53726
-Petr Bar Biryukov,274,209.0,85308
-Juan Bautista Torres,275,208.0,77659
-Oriol Roca Batalla,276,205.0,18771
-Alexander Ritschard,277,204.0,21464
-Reilly Opelka,278,200.0,28087
-Max Basing,279,200.0,67853
-Mili Poljicak,280,199.0,84120
-Hynek Barton,281,199.0,86156
-Zdenek Kolar,282,198.0,30856
-Hayato Matsuoka,283,197.0,95461
-Daniel Milavsky,284,197.0,82490
-Petr Nesterov,285,196.0,81784
-Fajing Sun,286,196.0,34537
-Igor Ribeiro Marcondes,287,195.0,29610
-Jonas Forejtek,288,193.0,66254
-Charles Broom,289,192.0,39438
-Radu Mihai Papoe,290,190.0,70477
-Masamichi Imamura,291,190.0,42990
-Svyatoslav Gulin,292,186.0,91530
-Nicolas Kicker,293,186.0,18648
-Nick Hardt,294,185.0,38973
-Buvaysar Gadamauri,295,185.0,54146
-Yanki Erel,296,185.0,58726
-Timo Legout,297,184.0,78284
-Stefan Dostanic,298,181.0,67703
-Patrick Schoen,299,181.0,97382
-Andrej Nedic,300,180.0,77866
-Martin Krumich,301,180.0,70459
-Dali Blanch,302,179.0,78285
-Alejo Sanchez Quilez,303,179.0,98265
-Joaquin Aguilar Cardozo,304,178.0,98385
-Lui Maxted,305,178.0,83521
-Enrico Dalla Valle,306,178.0,32764
-Carlo Alberto Caniato,307,177.0,91428
-Carlos Maria Zarate,308,177.0,109920
-Lorenzo Giustino,309,177.0,11981
-Gonzalo Villanueva,310,176.0,24841
-Georgii Kravchenko,311,175.0,52552
-Stefano Napolitano,312,174.0,20465
-Alastair Gray,313,174.0,53159
-Pedro Boscardin Dias,314,174.0,69729
-Filip Cristian Jianu,315,174.0,55290
-Guy Den Ouden,316,173.0,84236
-Henri Squire,317,173.0,48013
-Lucas Poullain,318,173.0,30496
-Marc-Andrea Huesler,319,171.0,35297
-Sean Cuenin,320,171.0,71357
-Holger Rune,321,170.0,69471
-Giles Hussey,322,170.0,71188
-Francesco Forti,323,168.0,51965
-Elias Ymer,324,167.0,26218
-Ugo Blanchet,325,167.0,44595
-Federico Bondioli,326,167.0,92247
-Philip Sekulic,327,166.0,73918
-Daniel Michalski,328,164.0,62258
-James McCabe,329,163.0,83315
-Anton Matusevich,330,162.0,59356
-Sandro Kopp,331,162.0,44209
-Cruz Hewitt,332,161.0,106055
-Florent Bax,333,161.0,54208
-Samuele Pieri,334,161.0,85763
-Jay Clarke,335,159.0,28992
-Laurent Lokoli,336,158.0,21548
-Pavel Lagutin,337,157.0,116729
-Matthew William Donald,338,157.0,86692
-Andres Martin,339,156.0,79066
-Tiago Pereira,340,156.0,92649
-Luciano Emanuel Ambrogi,341,155.0,81995
-Max Schoenhaus,342,155.0,95311
-Christian Langmo,343,155.0,30954
-Sebastian Sorger,344,154.0,84195
-Kasidit Samrej,345,153.0,55656
-Oliver Crawford,346,152.0,50133
-Daniel Elahi Galan,347,152.0,26845
-Alibek Kachmazov,348,151.0,72877
-Carl Emil Overbeck,349,151.0,81153
-Frederico Ferreira Silva,350,151.0,20396
-Moez Echargui,351,151.0,36114
-Daniel Masur,352,150.0,23816
-Florian Broska,353,150.0,45938
-Karan Singh,354,150.0,86083
-Yuta Shimizu,355,149.0,48871
-Jake Delaney,356,149.0,27114
-Franco Agamenone,357,148.0,17972
-Raphael Perot,358,148.0,76022
-Eliakim Coulibaly,359,147.0,79634
-Murphy Cassone,360,147.0,81980
-Duje Ajdukovic,361,147.0,47543
-Luis Carlos Alvarez Valdes,362,146.0,92059
-Mert Alkaya,363,146.0,44573
-Akira Santillan,364,145.0,27531
-Massimo Giunta,365,144.0,85513
-Carlos Sanchez Jover,366,142.0,42963
-Yaroslav Demin,367,141.0,85075
-Sergey Fomin,368,141.0,43553
-Juan Estevez,369,141.0,90029
-Aziz Dougaz,370,140.0,30626
-Paul Jubb,371,140.0,50382
-Arthur Nagel,372,139.0,89700
-Dimitar Kuzmanov,373,139.0,17837
-Jie Cui,374,138.0,45197
-Max Wiskandt,375,137.0,74151
-Andrey Chepelev,376,137.0,39445
-Mikhail Kukushkin,377,136.0,9043
-Tommaso Compagnucci,378,135.0,54380
-Eduardo Ribeiro,379,135.0,44217
-Ryan Nijboer,380,134.0,58606
-Norbert Gombos,381,133.0,17928
-Benjamin Hassan,382,133.0,32887
-Jacopo Vasami,383,132.0,114185
-Tiago Torres,384,132.0,69536
-Miguel Damas,385,132.0,41083
-Mika Petkovic,386,132.0,100215
-Henry Bernet,387,131.0,101158
-Blaise Bicknell,388,131.0,75024
-Juan Pablo Ficovich,389,131.0,29906
-Miguel Tobon,390,131.0,98292
-Tuncay Duran,391,130.0,85842
-Juan Cruz Martin Manzano,392,130.0,94958
-Ozan Baris,393,129.0,82492
-Jack Loge,394,129.0,96547
-Jack Kennedy,395,128.0,111500
-Bor Artnak,396,128.0,87865
-Manas Manoj Dhamne,397,128.0,94055
-Oleksii Krutykh,398,128.0,56420
-Edward Winter,399,127.0,83105
-Gilles Arnaud Bailly,400,127.0,92054
-Robert Strombachs,401,127.0,64479
-Robin Bertrand,402,126.0,83555
-Sander Jong,403,125.0,84237
-Justin Boulais,404,125.0,64632
-Enzo Aguiard,405,124.0,102670
-Sergi Perez Contri,406,124.0,32910
-Lucio Ratti,407,123.0,91721
-Mathys Erhard,408,122.0,50118
-Semen Pankin,409,122.0,59353
-Mitsuki Wei Kang Leong,410,121.0,95918
-Spencer Johnson,411,120.0,111370
-Mateus Alves,412,120.0,46407
-Ognjen Milic,413,120.0,103193
-Blake Ellis,414,120.0,33614
-Tyler Zink,415,120.0,69574
-Hiroki Moriya,416,119.0,11521
-Thanasi Kokkinakis,417,118.0,22432
-Khumoun Sultanov,418,118.0,28774
-Marek Gengel,419,118.0,36062
-Paulo Saraiva Dos Santos,420,118.0,67172
+Oriol Roca Batalla,232,250.0,18771
+Maxim Mrva,233,249.0,97984
+Alex Bolt,234,247.0,19689
+Omar Jasika,235,247.0,26965
+Francesco Maestrelli,236,246.0,63737
+Jay Dylan Hara Friend,237,246.0,89501
+Thomas Faurel,238,243.0,100234
+Juncheng Shang,239,242.0,86082
+Luca Nardi,240,241.0,71221
+Max Hans Rehberg,241,241.0,74153
+Alejandro Moro Canas,242,241.0,60625
+Harry Wendelken,243,240.0,65558
+Federico Agustin Gomez,244,239.0,35376
+Pierre-Hugues Herbert,245,238.0,14727
+Yosuke Watanuki,246,238.0,32729
+Roberto Carballes Baena,247,238.0,21506
+Michele Ribecai,248,238.0,100225
+Maks Kasnikowski,249,237.0,84060
+Juan Pablo Varillas,250,235.0,26153
+Max Houkes,251,235.0,68393
+Roberto Bautista Agut,252,233.0,1837
+Patrick Kypson,253,233.0,46718
+Matias Soto,254,232.0,58609
+Luka Mikrut,255,231.0,85851
+Felix Gill,256,230.0,73608
+Mees Rottgering,257,229.0,96765
+Chun Hsin Tseng,258,228.0,47557
+Leandro Riedi,259,227.0,79064
+Lui Maxted,260,227.0,83521
+Filippo Romano,261,227.0,90774
+Juan Bautista Torres,262,227.0,77659
+Vitaliy Sachko,263,225.0,28904
+Sumit Nagal,264,225.0,26922
+Cristian Garin,265,224.0,24840
+Eliot Spizzirri,266,223.0,71083
+Rodrigo Pacheco Mendez,267,223.0,89396
+Abedallah Shelbayh,268,221.0,76009
+Sebastian Gorzny,269,218.0,92474
+Dominic Stricker,270,217.0,73196
+Yu Hsiou Hsu,271,217.0,45979
+Gianluca Cadenasso,272,216.0,96517
+Calvin Hemery,273,216.0,25533
+Mackenzie Mcdonald,274,215.0,18094
+Yi Zhou,275,214.0,97973
+Cezar Cretu,276,210.0,53726
+Petr Bar Biryukov,277,209.0,85308
+Alexander Ritschard,278,204.0,21464
+Reilly Opelka,279,200.0,28087
+Max Basing,280,200.0,67853
+Buvaysar Gadamauri,281,199.0,54146
+Mili Poljicak,282,199.0,84120
+Hynek Barton,283,199.0,86156
+Zdenek Kolar,284,198.0,30856
+Hayato Matsuoka,285,197.0,95461
+Daniel Milavsky,286,197.0,82490
+Gonzalo Villanueva,287,197.0,24841
+Luis Carlos Alvarez Valdes,288,196.0,92059
+Petr Nesterov,289,196.0,81784
+Fajing Sun,290,196.0,34537
+Igor Ribeiro Marcondes,291,195.0,29610
+Jonas Forejtek,292,193.0,66254
+Charles Broom,293,192.0,39438
+Radu Mihai Papoe,294,190.0,70477
+Nicolas Kicker,295,190.0,18648
+Masamichi Imamura,296,190.0,42990
+Svyatoslav Gulin,297,186.0,91530
+Nick Hardt,298,185.0,38973
+Yanki Erel,299,185.0,58726
+Timo Legout,300,184.0,78284
+Stefan Dostanic,301,181.0,67703
+Patrick Schoen,302,181.0,97382
+Georgii Kravchenko,303,181.0,52552
+Andrej Nedic,304,180.0,77866
+Martin Krumich,305,180.0,70459
+Dali Blanch,306,179.0,78285
+Alejo Sanchez Quilez,307,179.0,98265
+Joaquin Aguilar Cardozo,308,178.0,98385
+Enrico Dalla Valle,309,178.0,32764
+Carlo Alberto Caniato,310,177.0,91428
+Carlos Maria Zarate,311,177.0,109920
+Lorenzo Giustino,312,177.0,11981
+Stefano Napolitano,313,174.0,20465
+Alastair Gray,314,174.0,53159
+Pedro Boscardin Dias,315,174.0,69729
+Filip Cristian Jianu,316,174.0,55290
+Guy Den Ouden,317,173.0,84236
+Henri Squire,318,173.0,48013
+Lucas Poullain,319,173.0,30496
+Pavel Lagutin,320,172.0,116729
+Marc-Andrea Huesler,321,171.0,35297
+Sean Cuenin,322,171.0,71357
+Holger Rune,323,170.0,69471
+Giles Hussey,324,170.0,71188
+Francesco Forti,325,168.0,51965
+Elias Ymer,326,167.0,26218
+Ugo Blanchet,327,167.0,44595
+Federico Bondioli,328,167.0,92247
+Luciano Emanuel Ambrogi,329,167.0,81995
+Tiago Pereira,330,167.0,92649
+Philip Sekulic,331,166.0,73918
+Daniel Michalski,332,164.0,62258
+James McCabe,333,163.0,83315
+Anton Matusevich,334,162.0,59356
+Florent Bax,335,162.0,54208
+Sandro Kopp,336,162.0,44209
+Cruz Hewitt,337,161.0,106055
+Samuele Pieri,338,161.0,85763
+Jay Clarke,339,159.0,28992
+Laurent Lokoli,340,158.0,21548
+Matthew William Donald,341,157.0,86692
+Andres Martin,342,156.0,79066
+Franco Agamenone,343,156.0,17972
+Carl Emil Overbeck,344,155.0,81153
+Max Schoenhaus,345,155.0,95311
+Kasidit Samrej,346,155.0,55656
+Christian Langmo,347,155.0,30954
+Florian Broska,348,154.0,45938
+Sebastian Sorger,349,154.0,84195
+Arthur Nagel,350,153.0,89700
+Oliver Crawford,351,152.0,50133
+Daniel Elahi Galan,352,152.0,26845
+Alibek Kachmazov,353,151.0,72877
+Frederico Ferreira Silva,354,151.0,20396
+Moez Echargui,355,151.0,36114
+Daniel Masur,356,150.0,23816
+Max Wiskandt,357,150.0,74151
+Duje Ajdukovic,358,150.0,47543
+Karan Singh,359,150.0,86083
+Yuta Shimizu,360,149.0,48871
+Jake Delaney,361,149.0,27114
+Raphael Perot,362,148.0,76022
+Eliakim Coulibaly,363,147.0,79634
+Murphy Cassone,364,147.0,81980
+Jie Cui,365,146.0,45197
+Mert Alkaya,366,146.0,44573
+Yaroslav Demin,367,145.0,85075
+Akira Santillan,368,145.0,27531
+Massimo Giunta,369,144.0,85513
+Carlos Sanchez Jover,370,142.0,42963
+Sergey Fomin,371,141.0,43553
+Aziz Dougaz,372,140.0,30626
+Paul Jubb,373,140.0,50382
+Juan Pablo Ficovich,374,139.0,29906
+Eduardo Ribeiro,375,139.0,44217
+Dimitar Kuzmanov,376,139.0,17837
+Andrey Chepelev,377,137.0,39445
+Mikhail Kukushkin,378,136.0,9043
+Tommaso Compagnucci,379,135.0,54380
+Gilles Arnaud Bailly,380,135.0,92054
+Mateus Alves,381,134.0,46407
+Ryan Nijboer,382,134.0,58606
+Norbert Gombos,383,133.0,17928
+Benjamin Hassan,384,133.0,32887
+Jacopo Vasami,385,132.0,114185
+Juan Cruz Martin Manzano,386,132.0,94958
+Miguel Damas,387,132.0,41083
+Mika Petkovic,388,132.0,100215
+Henry Bernet,389,131.0,101158
+Blaise Bicknell,390,131.0,75024
+Sergi Perez Contri,391,131.0,32910
+Miguel Tobon,392,131.0,98292
+Tuncay Duran,393,130.0,85842
+Ozan Baris,394,129.0,82492
+Jack Loge,395,129.0,96547
+Jack Kennedy,396,128.0,111500
+Bor Artnak,397,128.0,87865
+Tiago Torres,398,128.0,69536
+Ognjen Milic,399,128.0,103193
+Ivan Ivanov,400,128.0,99980
+Oleksii Krutykh,401,128.0,56420
+Edward Winter,402,127.0,83105
+Juan Estevez,403,127.0,90029
+Robert Strombachs,404,127.0,64479
+Johannus Monday,405,126.0,77192
+Sander Jong,406,125.0,84237
+Justin Boulais,407,125.0,64632
+Enzo Aguiard,408,124.0,102670
+Manas Manoj Dhamne,409,124.0,94055
+Semen Pankin,410,124.0,59353
+Lucio Ratti,411,123.0,91721
+Mathys Erhard,412,122.0,50118
+Mitsuki Wei Kang Leong,413,121.0,95918
+Spencer Johnson,414,120.0,111370
+Blake Ellis,415,120.0,33614
+Tyler Zink,416,120.0,69574
+Hiroki Moriya,417,119.0,11521
+Thanasi Kokkinakis,418,118.0,22432
+Khumoun Sultanov,419,118.0,28774
+Marek Gengel,420,118.0,36062
 Eric Vanshelboim,421,118.0,69838
-Alan Magadan,422,116.0,67202
-Li Tu,423,115.0,22710
-Hugo Grenier,424,115.0,28932
-Gabriele Piraino,425,115.0,86619
-Johan Nikles,426,115.0,29829
-Ivan Ivanov,427,115.0,99980
-Maxime Chazal,428,113.0,13209
-Giorgio Tabacco,429,113.0,84710
-Izan Almazan Valiente,430,113.0,99973
-Geoffrey Blancaneaux,431,113.0,35036
-Olle Wallin,432,112.0,79842
-Nikita Mashtakov,433,111.0,36258
-Digvijaypratap Singh,434,111.0,40054
-Moerani Bouzige,435,111.0,50146
-Yannik Kelm,436,110.0,88931
-Alex Marti Pujolras,437,110.0,51846
-Luca Staeheli,438,110.0,59487
-Dhakshineswar Suresh,439,109.0,55841
-Ivan Marrero Curbelo,440,108.0,42150
-Dmitry Popko,441,108.0,23142
-Hernan Casanova,442,108.0,23099
-Luca Castelnuovo,443,108.0,31327
-Niels Visker,444,108.0,73241
-Gerard Campana Lee,445,108.0,86348
-Sebastian Dominko,446,107.0,89110
-Oleksandr Ovcharenko,447,107.0,58432
-Gavin Young,448,106.0,103365
-Oleg Prihodko,449,105.0,36042
-Louis Wessels,450,105.0,38463
-Vadym Ursu,451,104.0,30801
-Ergi Kirkin,452,104.0,38936
-Pierluigi Basile,453,103.0,111954
-Anton Shepp,454,103.0,82975
-Pedro Sakamoto,455,103.0,18348
-Niels Mcdonald,456,102.0,104451
-Evan Zhu,457,102.0,36897
-Branko Djuric,458,101.0,80945
-Kenta Miyoshi,459,101.0,96788
-Johannus Monday,460,101.0,77192
-Marko Topo,461,101.0,84561
-Santiago Rodriguez Taverna,462,101.0,38876
-Michael Geerts,463,101.0,29462
-Gabriel Debru,464,100.0,85523
-Thijs Boogaard,465,100.0,103054
-James Kent Trotter,466,100.0,62166
-Garrett Johns,467,100.0,58591
-Fausto Tabacco,468,100.0,70909
-Filip Misolic,469,99.0,51417
-Peter Makk,470,99.0,51963
-Murkel Dellien,471,99.0,27205
-Quinn Vandecasteele,472,98.0,71628
-Koki Matsuda,473,98.0,97989
-Hamish Stewart,474,97.0,59443
-Karl Poling,475,97.0,44252
-Alexandr Binda,476,97.0,73055
-Filip Jeff Planinsek,477,97.0,80008
-Aziz Ouakaa,478,97.0,45300
-Karim Bennani,479,96.0,95483
-Andrej Martin,480,96.0,8721
-Eero Vasa,481,96.0,30743
-Trevor Svajda,482,95.0,94591
-Daniel Siniakov,483,95.0,78282
-Maximus Jones,484,95.0,82696
-Mitchell Krueger,485,95.0,17123
-Amit Vales,486,95.0,86599
-Isaac Becroft,487,95.0,71646
-Adrian Oetzbach,488,94.0,37199
-Andrew Fenty,489,94.0,64915
-Colin Sinclair,490,94.0,26960
-Lorenzo Joaquin Rodriguez,491,94.0,55868
-Naoya Honda,492,93.0,99982
-Ivan Gakhov,493,92.0,26500
-Dragos Nicolae Madaras,494,92.0,41961
-Alafia Ayeni,495,92.0,46474
-Juan Alejandro Hernandez,496,92.0,63018
-Pedro Vives Marcos,497,91.0,50511
-Romain Faucon,498,91.0,84352
-Keisuke Saitoh,499,90.0,76126
-George Loffhagen,500,89.0,63016
+Paulo Saraiva Dos Santos,422,118.0,67172
+Ivan Gakhov,423,117.0,26500
+Yannik Kelm,424,117.0,88931
+Ergi Kirkin,425,117.0,38936
+Alan Magadan,426,116.0,67202
+Li Tu,427,115.0,22710
+Hugo Grenier,428,115.0,28932
+Gabriele Piraino,429,115.0,86619
+Johan Nikles,430,115.0,29829
+Giorgio Tabacco,431,115.0,84710
+Robin Bertrand,432,115.0,83555
+Moerani Bouzige,433,114.0,50146
+Maxime Chazal,434,113.0,13209
+Izan Almazan Valiente,435,113.0,99973
+Geoffrey Blancaneaux,436,113.0,35036
+Ivan Marrero Curbelo,437,112.0,42150
+Olle Wallin,438,112.0,79842
+Nikita Mashtakov,439,111.0,36258
+Digvijaypratap Singh,440,111.0,40054
+Oleksandr Ovcharenko,441,110.0,58432
+Alex Marti Pujolras,442,110.0,51846
+Luca Staeheli,443,110.0,59487
+Dhakshineswar Suresh,444,109.0,55841
+Kenta Miyoshi,445,109.0,96788
+Maximus Jones,446,109.0,82696
+Karim Bennani,447,109.0,95483
+Dmitry Popko,448,108.0,23142
+Hernan Casanova,449,108.0,23099
+Luca Castelnuovo,450,108.0,31327
+Niels Visker,451,108.0,73241
+Sebastian Dominko,452,107.0,89110
+Gerard Campana Lee,453,107.0,86348
+Santiago Rodriguez Taverna,454,107.0,38876
+Lucas Andrade Da Silva,455,106.0,105210
+Gavin Young,456,106.0,103365
+Garrett Johns,457,106.0,58591
+Oleg Prihodko,458,105.0,36042
+Louis Wessels,459,105.0,38463
+Arthur Cazaux,460,103.0,70873
+Pierluigi Basile,461,103.0,111954
+Anton Shepp,462,103.0,82975
+Fausto Tabacco,463,103.0,70909
+Pedro Sakamoto,464,103.0,18348
+Aziz Ouakaa,465,103.0,45300
+Niels Mcdonald,466,102.0,104451
+Evan Zhu,467,102.0,36897
+Branko Djuric,468,101.0,80945
+Marko Topo,469,101.0,84561
+Peter Makk,470,101.0,51963
+Michael Geerts,471,101.0,29462
+Gabriel Debru,472,100.0,85523
+Thijs Boogaard,473,100.0,103054
+James Kent Trotter,474,100.0,62166
+Filip Misolic,475,99.0,51417
+Murkel Dellien,476,99.0,27205
+Daniel Siniakov,477,98.0,78282
+Quinn Vandecasteele,478,98.0,71628
+Koki Matsuda,479,98.0,97989
+John Echeverria,480,98.0,57038
+Hamish Stewart,481,97.0,59443
+Karl Poling,482,97.0,44252
+Alexandr Binda,483,97.0,73055
+Filip Jeff Planinsek,484,97.0,80008
+Lukas Pokorny,485,96.0,84323
+Eero Vasa,486,96.0,30743
+Andrej Martin,487,96.0,8721
+Naoya Honda,488,96.0,99982
+Trevor Svajda,489,95.0,94591
+Daniel Jade,490,95.0,108518
+Mitchell Krueger,491,95.0,17123
+Amit Vales,492,95.0,86599
+Isaac Becroft,493,95.0,71646
+Adrian Oetzbach,494,94.0,37199
+Andrew Fenty,495,94.0,64915
+Colin Sinclair,496,94.0,26960
+Lorenzo Joaquin Rodriguez,497,94.0,55868
+Alafia Ayeni,498,92.0,46474
+Juan Alejandro Hernandez,499,92.0,63018
+Romain Faucon,500,92.0,84352
