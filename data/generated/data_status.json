@@ -1,5 +1,5 @@
 {
-  "started_utc": "2026-12-19T14:14:43+00:00",
+  "started_utc": "2026-12-20T14:35:30+00:00",
   "tennismylife": {
     "2025.csv": {
       "ok": true,
@@ -25,7 +25,7 @@
   "matchstat": {
     "ok": true,
     "rankings": 500,
-    "recent_results": 43,
+    "recent_results": 42,
     "api_calls": 208
   },
   "court_speed": {
@@ -39,13 +39,13 @@
     "url": "http://www.tennis-data.co.uk/2026/2026.xlsx"
   },
   "database": {
-    "input_rows": 437924,
+    "input_rows": 437926,
     "lower_tier_removed": 1085,
     "challenger_rows": 267635,
     "qualifying_removed": 1780,
-    "duplicates_removed": 227815,
-    "output_rows": 206527,
-    "latest_date": "20261218"
+    "duplicates_removed": 227814,
+    "output_rows": 206530,
+    "latest_date": "20261219"
   },
-  "finished_utc": "2026-12-19T14:19:14+00:00"
+  "finished_utc": "2026-12-20T14:39:14+00:00"
 }
