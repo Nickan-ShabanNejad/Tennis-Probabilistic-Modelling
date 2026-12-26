@@ -1,5 +1,5 @@
 {
-  "started_utc": "2026-12-25T15:45:54+00:00",
+  "started_utc": "2026-12-26T14:55:55+00:00",
   "tennismylife": {
     "2025.csv": {
       "ok": true,
@@ -25,7 +25,7 @@
   "matchstat": {
     "ok": true,
     "rankings": 500,
-    "recent_results": 28,
+    "recent_results": 20,
     "api_calls": 208
   },
   "court_speed": {
@@ -35,17 +35,17 @@
   },
   "closing_odds": {
     "ok": false,
-    "error": "404 Client Error: Not Found for url: https://www.tennis-data.co.uk/2026/2026.xlsx",
+    "error": "403 Client Error: Forbidden for url: http://www.tennis-data.co.uk/2026/2026.xlsx",
     "url": "http://www.tennis-data.co.uk/2026/2026.xlsx"
   },
   "database": {
-    "input_rows": 438178,
+    "input_rows": 438172,
     "lower_tier_removed": 1085,
-    "challenger_rows": 267870,
+    "challenger_rows": 267866,
     "qualifying_removed": 1780,
-    "duplicates_removed": 227940,
-    "output_rows": 206656,
+    "duplicates_removed": 227933,
+    "output_rows": 206657,
     "latest_date": "20261214"
   },
-  "finished_utc": "2026-12-25T15:49:40+00:00"
+  "finished_utc": "2026-12-26T14:59:31+00:00"
 }
