@@ -1,20 +1,15 @@
 {
-  "started_utc": "2026-12-31T16:27:40+00:00",
+  "started_utc": "2027-01-01T16:44:40+00:00",
   "tennismylife": {
-    "2025.csv": {
-      "ok": true,
-      "rows": 2943,
-      "url": "https://stats.tennismylife.org/data/2025.csv"
-    },
     "2026.csv": {
       "ok": true,
       "rows": 2845,
       "url": "https://stats.tennismylife.org/data/2026.csv"
     },
-    "2025_challenger.csv": {
-      "ok": true,
-      "rows": 6661,
-      "url": "https://stats.tennismylife.org/data/2025_challenger.csv"
+    "2027.csv": {
+      "ok": false,
+      "error": "404 Client Error: Not Found for url: https://raw.githubusercontent.com/Tennismylife/TML-Database/master/2027.csv",
+      "url": "https://raw.githubusercontent.com/Tennismylife/TML-Database/master/2027.csv"
     },
     "2026_challenger.csv": {
       "ok": true,
@@ -25,7 +20,7 @@
   "matchstat": {
     "ok": true,
     "rankings": 500,
-    "recent_results": 8,
+    "recent_results": 5,
     "api_calls": 208
   },
   "court_speed": {
@@ -35,17 +30,17 @@
   },
   "closing_odds": {
     "ok": false,
-    "error": "403 Client Error: Forbidden for url: http://www.tennis-data.co.uk/2026/2026.xlsx",
-    "url": "http://www.tennis-data.co.uk/2026/2026.xlsx"
+    "error": "403 Client Error: Forbidden for url: http://www.tennis-data.co.uk/2027/2027.xlsx",
+    "url": "http://www.tennis-data.co.uk/2027/2027.xlsx"
   },
   "database": {
-    "input_rows": 438714,
+    "input_rows": 429109,
     "lower_tier_removed": 1085,
-    "challenger_rows": 268404,
+    "challenger_rows": 261740,
     "qualifying_removed": 1780,
-    "duplicates_removed": 228182,
-    "output_rows": 206950,
+    "duplicates_removed": 218575,
+    "output_rows": 206952,
     "latest_date": "20261214"
   },
-  "finished_utc": "2026-12-31T16:31:17+00:00"
+  "finished_utc": "2027-01-01T16:48:53+00:00"
 }
