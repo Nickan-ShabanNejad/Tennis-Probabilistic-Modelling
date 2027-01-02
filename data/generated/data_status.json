@@ -1,5 +1,5 @@
 {
-  "started_utc": "2027-01-01T16:44:40+00:00",
+  "started_utc": "2027-01-02T15:22:52+00:00",
   "tennismylife": {
     "2026.csv": {
       "ok": true,
@@ -20,7 +20,7 @@
   "matchstat": {
     "ok": true,
     "rankings": 500,
-    "recent_results": 5,
+    "recent_results": 3,
     "api_calls": 208
   },
   "court_speed": {
@@ -36,11 +36,11 @@
   "database": {
     "input_rows": 429109,
     "lower_tier_removed": 1085,
-    "challenger_rows": 261740,
+    "challenger_rows": 261738,
     "qualifying_removed": 1780,
-    "duplicates_removed": 218575,
-    "output_rows": 206952,
+    "duplicates_removed": 218574,
+    "output_rows": 206953,
     "latest_date": "20261214"
   },
-  "finished_utc": "2027-01-01T16:48:53+00:00"
+  "finished_utc": "2027-01-02T15:26:31+00:00"
 }

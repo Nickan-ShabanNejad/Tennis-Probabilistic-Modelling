@@ -1,5 +1,5 @@
 {
-  "trained_at_utc": "2027-01-01T16:50:31+00:00",
+  "trained_at_utc": "2027-01-02T15:28:34+00:00",
   "latest_match_date": "2026-12-14",
   "latest_priced_match": "2026-11-22",
   "training_matches": 67987,
@@ -69,7 +69,7 @@
   ],
   "selected_model": "logistic_regression",
   "selection_log_loss": {
-    "logistic_regression": 0.5949822905820583,
+    "logistic_regression": 0.5949822947969713,
     "gradient_boosting": 0.5996692479345742
   },
   "recency_half_life_years": 5.0,
@@ -168,7 +168,7 @@
         "year": 2026,
         "matches": 1920,
         "market_source": "market-average close",
-        "model_log_loss": 0.5974808158278814,
+        "model_log_loss": 0.597480829286076,
         "market_log_loss": 0.5950160672490165,
         "model_accuracy": 0.6817708333333333,
         "market_accuracy": 0.6848958333333334
@@ -180,8 +180,8 @@
     "model_coef": 0.1551979739633634,
     "market_coef": 0.8506830971409203,
     "fitted_matches": 18637,
-    "consensus_model_coef": 0.19225262453345257,
-    "consensus_market_coef": 0.7955718235318411,
+    "consensus_model_coef": 0.19225264100468606,
+    "consensus_market_coef": 0.7955718067021739,
     "consensus_fitted_matches": 20723
   },
   "blend_benchmark": {
@@ -590,7 +590,7 @@
     "note": "Probability source: Pinnacle moneyline when available (else rating model) -> per-set win probability -> P(4+ sets) -> logistic correction. No historical total-sets prices exist in the archive, so betting ROI on this market cannot be backtested; track it live."
   },
   "data": {
-    "matches": 206952,
+    "matches": 206953,
     "latest_date": "20261214",
     "market_history": {
       "priced_matches": 50418,
